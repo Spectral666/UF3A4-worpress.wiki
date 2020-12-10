@@ -7,6 +7,9 @@ En esta wiki de github se le explicará como instalar nuestro Wordpress Local, e
 
 ## Instalación de nuestro servidor local (XAMPP - 3.2.4)
 Xampp es el programa que nos recomienda Worpress local ya que cumple con  todos los requisitos y servicios que necesitamos.
+Para descargar Xampp deberemos de dirigirnos a la siguiente página donde descargaremos la versión que nosotros queramos y corresponda a nuestro equipo https://www.apachefriends.org/download.html.
+
+![](https://upload.wikimedia.org/wikipedia/en/thumb/7/78/XAMPP_logo.svg/200px-XAMPP_logo.svg.png)
 
 ### Requisitos que necesita Wordpress Local:
 * Versión 7.4 o superior de PHP.
@@ -14,3 +17,8 @@ Xampp es el programa que nos recomienda Worpress local ya que cumple con  todos 
 * En caso de no tener MySQL tener MariaDB versión 10.1 o superior.
 * Necesita Apache o Nginx para correr el servicio.
 
+***
+
+### Pasos para instalar y configurar Xampp
+1. Ejecutaremos el instalador y seguiremos los pasos que nos marca hasta finalizar el proceso.
+2. Una vez instalado, abriremos xampp y presionaremos start
