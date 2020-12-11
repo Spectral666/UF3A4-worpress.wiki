@@ -1,4 +1,4 @@
-# Documentación Instalación Wordpress LOCAL (2020-2021)
+# Documentación Instalación Wordpress LOCAL 5.6 - Windows (2020-2021)
 En esta wiki de github se le explicará como instalar nuestro Wordpress Local, el primer paso de todo será instalar nuestro servidor local:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/WordPress_blue_logo.svg/380px-WordPress_blue_logo.svg.png)
@@ -8,7 +8,7 @@ En esta wiki de github se le explicará como instalar nuestro Wordpress Local, e
 ## Instalación de nuestro servidor local (XAMPP - 3.2.4)
 Xampp es el programa que nos recomienda Worpress local ya que cumple con  todos los requisitos y servicios que necesitamos.
 Para descargar Xampp deberemos de dirigirnos a la siguiente página donde descargaremos la versión que nosotros queramos y corresponda a nuestro equipo https://www.apachefriends.org/download.html.
-
+Xampp nos instalará MySQL 7.4.3, Apache 2.4.41, PHP y 7.4.3.
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/7/78/XAMPP_logo.svg/200px-XAMPP_logo.svg.png)
 
 ### Requisitos que necesita Wordpress Local:
@@ -21,4 +21,5 @@ Para descargar Xampp deberemos de dirigirnos a la siguiente página donde descar
 
 ### Pasos para instalar y configurar Xampp
 1. Ejecutaremos el instalador y seguiremos los pasos que nos marca hasta finalizar el proceso.
-2. Una vez instalado, abriremos xampp y presionaremos start
+2. Una vez instalado, abriremos xampp y presionaremos start.
+3. 
