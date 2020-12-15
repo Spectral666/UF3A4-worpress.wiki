@@ -32,4 +32,10 @@ Xampp nos instalará MySQL 7.4.3, Apache 2.4.41, PHP y 7.4.3.
 * Una vez en nuestro phpMyAdmin, iremos a nuestras bases de datos y crearemos la base de datos con el nombre que queramos agregando el prefijo de bd_ (dentro de ella no crearemos ninguna tabla, ya que cuando instalemos wordpress se crearán automaticamente).
 *
 
+## Instalación de nuestro Wordpress Local 5.6
+Con Wordpress en local, podremos realizar muchas mas acciones y editar infinitamente mas nuestra web que si lo hicieramos desde Wordpress web. A continuación os enseñaremos como poder instalarlo.
 
+### Pasos para instalar Wordpress Local
+1. Primero de todo deberemos de tener nuestro xampp ejecutado con el Apache y MySQL, a la vez habiendo creado nuestra base de datos (en nuestro caso bd_prueba).
+2. Descomprimiremos el zip descargado de wordpress en el directorio raíz de nuestro servidor local, htdocs. Recomiendo que le pongamos el nombre de lo que queramos hacer en wordpress local, en nuestro caso le hemos puesto Prueba.
+3. Una vez asegurados del paso anterior, en nuestro buscador teclearemos de nuevo localhost, y nos enviará al índex de nuestra carpeta raíz de nuestro servidor local xampp (htdocs) 
