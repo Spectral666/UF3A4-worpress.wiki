@@ -24,6 +24,12 @@ Xampp nos instalará MySQL 7.4.3, Apache 2.4.41, PHP y 7.4.3.
 1. Ejecutaremos el instalador y seguiremos los pasos que nos marca hasta finalizar el proceso.
 2. Una vez instalado, abriremos xampp y presionaremos start en los apartados de Apache y MySQL.
 
+![](https://github.com/Spectral666/UF3A4-worpress/blob/main/Captura1.PNG)
+
+3. Para poder usar nuestro Wordpress local necesitaremos nuestra base de datos, la cual explicaremos como hacerlo a continuación:
+* Teniendo activado nuestro xampp, nos dirigimos al buscador y tecleamos localhost (en vuestro caso ya os redirigirá al dashboard, en mi caso he de especificar la ruta y me sale en html y no CSS).
+* En el dashboard nos iremos a phpMyAdmin. Podemos acceder tanto presionando en el enlace del propio dashboard, como especificando la ruta localhost/phpmyadmin.
+* Una vez en nuestro phpMyAdmin, iremos a nuestras bases de datos y crearemos la base de datos con el nombre que queramos agregando el prefijo de bd_ (dentro de ella no crearemos ninguna tabla, ya que cuando instalemos wordpress se crearán automaticamente).
+*
 
 
-3. 
