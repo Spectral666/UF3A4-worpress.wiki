@@ -72,6 +72,18 @@ Con Wordpress en local, podremos realizar muchas mas acciones y editar infinitam
 
 ## Glosario
 
-* **Backend de una aplicación:** el backend de una aplicación es aquello que está detrás de aqu
+* **Back-end de una aplicación:** el backend de una aplicación es aquello que está detrás de aqu
 
 ![](https://github.com/Spectral666/UF3A4-worpress/blob/main/Captura8.PNG)
+
+* **Front-end de una aplicación:**
+
+![](https://github.com/Spectral666/UF3A4-worpress/blob/main/Captura9.PNG)
+
+* **Database de una aplicación:**
+* **htdocs:**
+* **PHP:**
+* **phpMyAdmin:**
+* **Role:**
+* **Web Server:**
+* **Widgets de Wordpress:**
